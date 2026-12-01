@@ -8,7 +8,6 @@ const pushNotification = (posTop, posRight, title, description, type) => {
   wrapper.style.top = `${posTop}px`; 
   wrapper.style.right = `${posRight}px`;
 
-
   const heading = document.createElement('h2');
   heading.classList.add('title');
   heading.textContent = title;
