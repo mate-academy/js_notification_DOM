@@ -1,7 +1,27 @@
 'use strict';
 
 const pushNotification = (posTop, posRight, title, description, type) => {
-  // write code here
+
+  const wrapper  = document.createElement('div');
+  wrapper.classList.add('notification', type); 
+
+  wrapper.style.top = `${posTop}px`; 
+  wrapper.style.right = `${posRight}px`;
+
+  const heading = document.createElement('h2');
+  heading.classList.add('title');
+  heading.textContent = title;
+
+  const bodyText = document.createElement('p');
+  bodyText.textContent = description;
+
+  wrapper.append(heading, bodyText);
+  document.body.append(wrapper);
+
+  setTimeout(() => {
+      wrapper.style.visibility = 'hidden'; 
+    }, 2000);
+
 };
 
 pushNotification(
