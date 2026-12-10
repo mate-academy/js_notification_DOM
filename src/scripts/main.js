@@ -5,7 +5,7 @@ const pushNotification = (posTop, posRight, title, description, type) => {
 
   notification.className = `notification ${type}`;
   notification.style.top = `${posTop}px`;
-  notification.style.right = `$[posRight]px`;
+  notification.style.right = `${posRight}px`;
 
   const heading = document.createElement('h2');
 
