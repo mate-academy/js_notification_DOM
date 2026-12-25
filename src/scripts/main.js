@@ -1,7 +1,27 @@
 'use strict';
 
 const pushNotification = (posTop, posRight, title, description, type) => {
-  // write code here
+  const blockElement = document.createElement('div');
+  const titleElement = document.createElement('h2');
+  const descriptionElement = document.createElement('p');
+
+  blockElement.setAttribute('class', `notification ${type}`);
+  titleElement.setAttribute('class', 'title');
+
+  blockElement.style.top = `${posTop}px`;
+  blockElement.style.right = `${posRight}px`;
+
+  titleElement.textContent = `${title}`;
+  descriptionElement.textContent = `${description}`;
+
+  document.body.append(blockElement);
+
+  blockElement.append(titleElement);
+  blockElement.append(descriptionElement);
+
+  setTimeout(() => {
+    blockElement.style.visibility = 'hidden';
+  }, 2000);
 };
 
 pushNotification(
