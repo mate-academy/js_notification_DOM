@@ -8,8 +8,6 @@ const pushNotification = (posTop, posRight, title, description, type) => {
   blockElement.setAttribute('class', `notification ${type}`);
   titleElement.setAttribute('class', 'title');
 
-  blockElement.style.width = 'fit-content';
-  blockElement.style.height = 'fit-content';
   blockElement.style.top = `${posTop}px`;
   blockElement.style.right = `${posRight}px`;
 
